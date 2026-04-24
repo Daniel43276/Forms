@@ -1,0 +1,36 @@
+.form-container {
+  max-width: 500px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+button {
+  padding: 10px 16px;
+  margin-top: 1rem;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.success {
+  color: green;
+  font-size: 0.9rem;
+}
+
+body {
+  background: linear-gradient(130deg, #365563,#446879, #779eb2, #8eb1c2);
+}
